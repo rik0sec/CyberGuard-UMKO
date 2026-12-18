@@ -14,29 +14,30 @@ Screenshot berikut diambil dari aplikasi Android CyberGuard UMKO menggunakan aku
 
 <table>
   <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/03_beranda.png" width="260" alt="Beranda CyberGuard UMKO"><br>
+    <td align="center" width="50%">
+      <img src="screenshots/03_beranda.png" width="300" alt="Beranda CyberGuard UMKO"><br>
       <b>Beranda</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/08_modul_pembelajaran.png" width="260" alt="Daftar Modul Pembelajaran"><br>
-      <b>Modul</b>
-    </td>
-    <td align="center" width="33%">
-      <img src="screenshots/12_lab_langkah.png" width="260" alt="Langkah Guided Lab"><br>
-      <b>Guided Lab</b>
+    <td align="center" width="50%">
+      <img src="screenshots/08_modul_pembelajaran.png" width="300" alt="Daftar Modul Pembelajaran"><br>
+      <b>Modul Pembelajaran</b>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <img src="screenshots/05_tips_keamanan.png" width="260" alt="Daftar Tips Keamanan"><br>
+    <td align="center" width="50%">
+      <img src="screenshots/12_lab_langkah.png" width="300" alt="Langkah Guided Lab"><br>
+      <b>Guided Lab</b>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/05_tips_keamanan.png" width="300" alt="Daftar Tips Keamanan"><br>
       <b>Tips Keamanan</b>
     </td>
-    <td align="center" width="33%">
-      <img src="screenshots/13_profil.png" width="260" alt="Profil Pengguna"><br>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" width="100%">
+      <img src="screenshots/13_profil.png" width="300" alt="Profil Pengguna"><br>
       <b>Profil</b>
     </td>
-    <td align="center" width="33%"></td>
   </tr>
 </table>
 
