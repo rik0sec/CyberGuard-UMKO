@@ -3,7 +3,7 @@
 Dokumen ini merangkum pengujian yang dilakukan terhadap backend REST API, aplikasi Android (UI pada perangkat fisik), serta pemeriksaan keamanan. Semua pengujian menggunakan data uji sementara yang kemudian dibersihkan; tidak ada akun mahasiswa asli yang diubah atau dihapus.
 
 - **Tanggal pengujian:** 18 Desember 2026
-- **Perangkat uji:** HP Android fisik via ADB (`1b03ca200404`)
+- **Perangkat uji:** HP Android fisik melalui ADB (identitas perangkat disamarkan)
 - **Backend:** CodeIgniter 4.7.6 + MariaDB lokal (`192.168.1.20:8080`)
 - **APK diuji:** debug build `com.rikonugroho.cyberguardumko` v1.0 (versionCode 1)
 
@@ -97,9 +97,9 @@ Skrip uji API menjalankan alur nyata terhadap backend lokal dengan akun demo sem
 
 ## 3. Pengujian UI Android (Perangkat Fisik)
 
-**Perangkat:** HP Android fisik via ADB (`1b03ca200404`)  
+**Perangkat:** HP Android fisik melalui ADB (identitas perangkat disamarkan)  
 **APK diuji:** `apk/CyberGuard-UMKO-v1.0-debug.apk` (7.625.696 byte, SHA-256 `2fbfaf79092ec3a47e574dca6ad43fa157cf70e6c205965ca5166224728f673c`)  
-**Lingkungan:** backend lokal aktif di `192.168.1.20:8080`; sesi mahasiswa existing (Riko) dipakai untuk uji Beranda/Tips/Modul/Lab tanpa mengubah data; akun demo sementara dibuat untuk uji registrasi–logout dan kemudian dihapus.
+**Lingkungan:** backend lokal aktif di `192.168.1.20:8080`; sesi mahasiswa existing (pemilik perangkat) dipakai untuk uji Beranda/Tips/Modul/Lab tanpa mengubah data; akun demo sementara (data fiktif) dibuat untuk uji registrasi–logout dan kemudian dihapus.
 
 ### 3.1 Beranda
 - Teks/unsur laporan insiden, CSIRT, "Buat laporan", dan ajakan pelaporan **tidak ditemukan** di Beranda maupun navigasi.
@@ -124,18 +124,18 @@ Skrip uji API menjalankan alur nyata terhadap backend lokal dengan akun demo sem
 
 ### 3.5 Registrasi, OTP, Login, Profil, Ubah Password, Logout (Akun Demo)
 - **Validasi lokal registrasi:** konfirmasi kata sandi tidak cocok (14 vs 13 karakter) → permintaan ditolak, tetap di `RegisterActivity`, tidak ada akun terbuat.
-- **Registrasi valid via UI:** Nama "Mahasiswa Demo UI", email `ui.demo.1797598163@example.com`, NIM `9759816389`, prodi Sistem Teknologi Informasi, semester 1 → akun tersimpan `belum_terverifikasi` dan layar **Verifikasi email** tampil dengan tombol "Kirim ulang kode (…)"; email tujuan tampil sesuai.
+- **Registrasi valid via UI:** data akun demo fiktif (nama, email `@example.com`, dan NIM sementara), prodi Sistem Teknologi Informasi, semester 1 → akun tersimpan `belum_terverifikasi` dan layar **Verifikasi email** tampil dengan tombol "Kirim ulang kode (…)"; email tujuan tampil sesuai.
 - **Verifikasi OTP via UI:**
-  - Kode salah `000000` → ditolak, tetap di `VerifyOtpActivity`, `attempt_count` naik menjadi 1.
-  - Kode benar `123456` → **berhasil**; akun menjadi `aktif`, `email_verified_at` dan `used_at` terisi, aplikasi kembali ke layar login.
+  - Kode OTP salah → ditolak, tetap di `VerifyOtpActivity`, `attempt_count` naik menjadi 1.
+  - Kode OTP benar (kode uji terkontrol) → **berhasil**; akun menjadi `aktif`, `email_verified_at` dan `used_at` terisi, aplikasi kembali ke layar login.
   - *Catatan transparansi:* kode OTP benar pada akun demo disetel secara terkontrol di database (hash bcrypt) karena inbox email tidak dapat diakses dari lingkungan pengujian. Pengiriman SMTP saat registrasi tetap dipanggil dan diterima server SMTP.
 - **Login via UI:**
   - Password salah → pesan **"Email/NIM atau password tidak sesuai."** tampil, tetap di `MainActivity`.
-  - Password benar → masuk `DashboardActivity`: "Halo, Mahasiswa", ringkasan 0/6 modul, 0/3 lab.
+  - Password benar → masuk `DashboardActivity`: sapaan pengguna, ringkasan 0/6 modul, 0/3 lab.
 - **Edit profil via UI:** semester diubah 1 → 2 lalu **Simpan perubahan** → profil menampilkan "Sistem Teknologi Informasi • Semester 2" dan database menyimpan `semester=2`.
-- **Ubah password via UI:** password lama `UiDemo2026Pass` → password baru `UiDemo2026Baru` (konfirmasi sama) → **Ganti password** berhasil. Verifikasi API: login password lama **401**, login password baru **200**; token sementara di-logout kembali.
+- **Ubah password via UI:** password lama → password baru (minimal 8 karakter, konfirmasi sama) → **Ganti password** berhasil. Verifikasi API: login dengan password lama **401**, login dengan password baru **200**; token sementara di-logout kembali.
 - **Logout via UI:** tombol "Keluar dari akun" membuka dialog konfirmasi "Keluar dari akun?" dengan tombol Batal/Keluar; konfirmasi Keluar membersihkan sesi lokal dan mencabut token di server.
-- **Pemulihan sesi:** setelah pengujian, sesi mahasiswa pemilik perangkat (Riko) aktif kembali di `DashboardActivity` dengan token login baru yang valid; data mahasiswa asli tidak diubah.
+- **Pemulihan sesi:** setelah pengujian, sesi mahasiswa pemilik perangkat aktif kembali di `DashboardActivity` dengan token login baru yang valid; data mahasiswa asli tidak diubah.
 
 ### 3.6 Pemeriksaan Crash
 - Crash buffer perangkat diperiksa: **0 kejadian** `Process: com.rikonugroho.cyberguardumko` / FATAL EXCEPTION dari aplikasi CyberGuard UMKO.

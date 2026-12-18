@@ -8,6 +8,42 @@ Aplikasi berfokus pada pembelajaran yang aman dan etis: materi terstruktur, kuis
 
 ---
 
+## Preview Aplikasi
+
+Screenshot berikut diambil dari aplikasi Android CyberGuard UMKO menggunakan akun demo fiktif:
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/03_beranda.png" width="260" alt="Beranda CyberGuard UMKO"><br>
+      <b>Beranda</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/08_modul_pembelajaran.png" width="260" alt="Daftar Modul Pembelajaran"><br>
+      <b>Modul</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/12_lab_langkah.png" width="260" alt="Langkah Guided Lab"><br>
+      <b>Guided Lab</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/05_tips_keamanan.png" width="260" alt="Daftar Tips Keamanan"><br>
+      <b>Tips Keamanan</b>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/13_profil.png" width="260" alt="Profil Pengguna"><br>
+      <b>Profil</b>
+    </td>
+    <td align="center" width="33%"></td>
+  </tr>
+</table>
+
+Screenshot lengkap (login, registrasi, detail modul, detail lab, detail tips, edit profil, dan dialog keluar) tersedia di folder [`screenshots/`](screenshots/).
+
+---
+
 ## 1. Fitur Utama
 
 | Area | Fitur |

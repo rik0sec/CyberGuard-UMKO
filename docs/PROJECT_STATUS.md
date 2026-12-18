@@ -69,7 +69,7 @@ Baseline setelah pembersihan data uji:
 |---|---|
 | `users` | 3 (1 akun uji lama belum terverifikasi + 2 mahasiswa aktif existing) |
 | `email_verifications` | 3 |
-| `api_tokens` | 39 (38 token baseline + 1 token sesi login aktif Riko yang dipulihkan setelah pengujian) |
+| `api_tokens` | 39 (38 token baseline + 1 token sesi login aktif mahasiswa pemilik perangkat yang dipulihkan setelah pengujian) |
 | `module_progress` | 5 |
 | `quiz_results` | 8 |
 | `lab_attempts` | 23 |
