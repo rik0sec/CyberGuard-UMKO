@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="screen_margin">20dp</dimen>
+    <dimen name="screen_margin_compact">16dp</dimen>
+    <dimen name="control_height">52dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+    <dimen name="app_bar_height">56dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+</resources>

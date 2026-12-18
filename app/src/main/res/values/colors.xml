@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Surface: hitam abu hangat, bukan biru -->
+    <color name="surface_base">#FF111312</color>
+    <color name="surface_elevated">#FF191C1A</color>
+    <color name="surface_container">#FF202421</color>
+    <color name="surface_high">#FF2A2F2B</color>
+    <color name="surface_sunken">#FF0C0E0D</color>
+
+    <!-- Teks -->
+    <color name="text_primary">#FFF5F5F2</color>
+    <color name="text_secondary">#FFC3C8C4</color>
+    <color name="text_muted">#FF9AA29C</color>
+    <color name="text_hint">#FF7C857F</color>
+    <color name="text_on_accent">#FFFFFFFF</color>
+
+    <!-- Brand: hijau tunggal -->
+    <color name="brand_primary">#FF37865A</color>
+    <color name="brand_primary_dark">#FF286744</color>
+    <!-- Alias lama tetap dipakai kode; nilainya sepenuhnya hijau. -->
+    <color name="brand_cyan">#FF37865A</color>
+    <color name="brand_cyan_soft">#FF74B98D</color>
+
+    <!-- Status: sengaja diredam, dibedakan oleh ikon dan teks -->
+    <color name="status_error">#FF4A514C</color>
+    <color name="status_error_text">#FFE6EAE7</color>
+    <color name="status_success">#FF37865A</color>
+    <color name="status_success_text">#FF74B98D</color>
+    <color name="status_warning">#FF4A514C</color>
+    <color name="status_warning_text">#FFD6DBD6</color>
+
+    <!-- Border, divider, dan permukaan halus -->
+    <color name="border_subtle">#14F5F5F2</color>
+    <color name="border_input">#2EF5F5F2</color>
+    <color name="border_cyan">#6637865A</color>
+    <color name="border_error">#66C3C8C4</color>
+    <color name="divider">#FF303632</color>
+    <color name="tint_error">#1FC3C8C4</color>
+    <color name="tint_cyan">#FF192A20</color>
+    <color name="tint_success">#1F37865A</color>
+    <color name="tint_warning">#1FC3C8C4</color>
+    <color name="ripple_light">#1FFFFFFF</color>
+    <color name="scrim">#CC0C0E0D</color>
+</resources>

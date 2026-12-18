@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Hanya untuk build debug/presentasi: mengizinkan HTTP ke backend lokal
+    (mis. http://192.168.1.106:8080) atau tunnel pengembangan.
+    File ini TIDAK ikut ke build release.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

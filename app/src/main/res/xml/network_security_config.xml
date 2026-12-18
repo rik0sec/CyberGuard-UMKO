@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Konfigurasi production: hanya HTTPS yang diizinkan.
+    Debug build memakai versi berbeda di src/debug/res/xml/ yang masih
+    mengizinkan HTTP untuk backend lokal.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

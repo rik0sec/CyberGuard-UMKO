@@ -1,0 +1,80 @@
+# ============================================================
+# Android / Gradle
+# ============================================================
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.DS_Store
+/build/
+/app/build/
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk.idsig
+*.log
+
+# Local artifact sementara (APK final yang dibagikan ada di /apk/)
+/app/release/
+
+# ============================================================
+# Rahasia & Signing (JANGAN pernah di-commit)
+# ============================================================
+/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Backend (CodeIgniter 4)
+# ============================================================
+/backend/.env
+/backend/vendor/
+/backend/build/
+/backend/phpunit
+.phpunit.result.cache
+/backend/.phpunit.result.cache
+
+# Runtime CodeIgniter: log, cache, sesi, upload pengguna
+/backend/writable/cache/*
+!/backend/writable/cache/index.html
+/backend/writable/logs/*
+!/backend/writable/logs/index.html
+/backend/writable/session/*
+!/backend/writable/session/index.html
+/backend/writable/debugbar/*
+!/backend/writable/debugbar/index.html
+/backend/writable/uploads/*
+!/backend/writable/uploads/index.html
+
+# Upload foto profil pengguna tidak boleh masuk repositori
+/backend/public/uploads/profiles/*
+!/backend/public/uploads/profiles/.htaccess
+!/backend/public/uploads/profiles/index.html
+
+# Backup / file sementara
+*.broken-backup
+*.bak
+*.orig
+*.tmp
+*.swp
+*~
+
+# ============================================================
+# Database dump berisi data pengguna (dilarang)
+# ============================================================
+*.sql.gz
+*.dump
+/backup/
+/database-dump/

@@ -1,0 +1,46 @@
+# Dependency & build
+/vendor/
+/build/
+/builds
+.phpunit.result.cache
+/phpunit
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Runtime CodeIgniter (log, cache, sesi, upload pengguna)
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/public/uploads/profiles/*
+!/public/uploads/profiles/.htaccess
+!/public/uploads/profiles/index.html
+
+# Backup / file sementara
+*.broken-backup
+*.bak
+*.orig
+*.tmp
+*.swp
+*~
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

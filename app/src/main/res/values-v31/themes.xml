@@ -1,0 +1,8 @@
+<resources>
+    <!-- Splash screen Android 12+ memakai identitas brand, bukan ikon default. -->
+    <style name="Theme.CyberGuardUMKO" parent="Base.Theme.CyberGuardUMKO">
+        <item name="android:windowSplashScreenBackground">@color/surface_base</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/surface_base</item>
+    </style>
+</resources>

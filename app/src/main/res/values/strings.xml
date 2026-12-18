@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">CyberGuard UMKO</string>
+
+    <!-- Login -->
+    <string name="cd_logo">Logo CyberGuard UMKO</string>
+
+    <!-- Profil -->
+    <string name="cd_profile_photo">Foto profil</string>
+    <string name="profile_photo_hint">Ketuk foto untuk mengganti</string>
+    <string name="profile_photo_uploading">Mengunggah foto…</string>
+    <string name="profile_photo_success">Foto profil diperbarui.</string>
+    <string name="profile_photo_error">Gagal memperbarui foto profil.</string>
+    <string name="login_brand_subtitle">Portal Edukasi &amp; Lab Keamanan Siber Kampus</string>
+    <string name="login_title">Selamat datang kembali</string>
+    <string name="login_subtitle">Masuk dengan akun mahasiswa UMKO untuk melanjutkan praktikum lab dan materi keamanan siber.</string>
+    <string name="login_label_identifier">Email kampus atau NIM</string>
+    <string name="login_hint_identifier">Email atau NIM mahasiswa</string>
+    <string name="login_helper_identifier">Gunakan email atau NIM yang terdaftar di UMKO</string>
+    <string name="login_label_password">Kata sandi</string>
+    <string name="login_hint_password">Masukkan kata sandi</string>
+    <string name="login_password_min">Minimal 8 karakter</string>
+    <string name="login_show_password">Tampilkan kata sandi</string>
+    <string name="login_hide_password">Sembunyikan kata sandi</string>
+    <string name="login_button">Masuk ke Platform</string>
+    <string name="login_button_loading">Memproses…</string>
+    <string name="login_forgot_password">Lupa kata sandi?</string>
+    <string name="login_register_prompt">Belum punya akun mahasiswa?</string>
+    <string name="login_register_action">Daftar sekarang</string>
+    <string name="login_register_soon">Halaman registrasi akan dibuat berikutnya.</string>
+    <string name="login_footer">Universitas Muhammadiyah Kotabumi · Platform Edukasi Keamanan Siber</string>
+    <string name="login_error_identifier_empty">Email atau NIM wajib diisi.</string>
+    <string name="login_error_password_empty">Kata sandi wajib diisi.</string>
+    <string name="login_error_network">Tidak dapat terhubung ke server. Periksa koneksi internet dan coba lagi.</string>
+    <string name="login_error_throttled">Terlalu banyak percobaan masuk. Coba lagi beberapa menit lagi.</string>
+    <string name="login_error_generic">Login gagal. Periksa kembali data kamu.</string>
+    <string name="session_expired">Sesi berakhir. Silakan masuk kembali.</string>
+</resources>
